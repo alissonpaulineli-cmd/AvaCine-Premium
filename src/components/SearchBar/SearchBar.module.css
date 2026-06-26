@@ -1,0 +1,1 @@
+.search{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.13);border-radius:999px;padding:0 16px;max-width:460px}.search input{height:50px;flex:1;background:transparent;border:0;color:white;outline:0}.search:focus-within{border-color:var(--red);box-shadow:0 0 0 4px rgba(229,9,20,.14)}

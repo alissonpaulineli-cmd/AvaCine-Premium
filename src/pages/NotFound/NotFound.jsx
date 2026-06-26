@@ -1,0 +1,2 @@
+import { useNavigate } from 'react-router-dom'
+export default function NotFound(){const navigate=useNavigate();return <section className="container" style={{paddingTop:80}}><span className="pill">404</span><h1>Página não encontrada</h1><p style={{color:'#bbb'}}>A rota acessada não existe no AvaCine.</p><button className="btn btnPrimary" onClick={()=>navigate('/')}>Voltar ao início</button></section>}
