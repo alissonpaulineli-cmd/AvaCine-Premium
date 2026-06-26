@@ -1,8 +1,8 @@
 # AvaCine Premium
 
 ## Integrantes
-- Alisson Paulineli — RA: preencher
-- Iasmim Cunha — RA: preencher
+- Alisson Paulineli — RA: 5168207
+- Iasmim Cunha — RA: 5168206
 
 ## Título do projeto
 AvaCine Premium — Catálogo e compra simulada de cinema
